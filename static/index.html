@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Question Generator</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Permanent+Marker&family=Work+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+
+    <div class="board-frame">
+        <div class="board">
+
+            <header class="hero">
+                <p class="eyebrow">MR. STARTOCODE'S CLASSROOM</p>
+                <h1 class="chalk-title">Question&nbsp;Generator</h1>
+                <p class="hero-sub">Chalk in a subject and a topic, and walk out with a fresh set of study questions.</p>
+            </header>
+
+            <main>
+                <form class="quiz-form" method="post" action="/generate">
+                    <div class="field">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" placeholder="e.g. Biology" required />
+                    </div>
+
+                    <div class="field">
+                        <label for="topic">Topic</label>
+                        <input type="text" id="topic" name="topic" placeholder="e.g. Photosynthesis" required />
+                    </div>
+
+                    <div class="field field-narrow">
+                        <label for="num_questions">Number of Questions</label>
+                        <input type="number" id="num_questions" name="num_questions" min="1" max="25" value="5" required />
+                    </div>
+
+                    <button type="submit" class="chalk-button">Generate Questions</button>
+                </form>
+
+                <!-- RESULTS_PLACEHOLDER -->
+            </main>
+
+            <footer class="board-footer">
+                <span class="chalk-dot">&bull;</span>
+                Built by <strong>Prince Pio Anaayire</strong>
+                <span class="chalk-dot">&bull;</span>
+                Powered by the Startocode Core Generation Engine
+                <span class="chalk-dot">&bull;</span>
+            </footer>
+
+        </div>
+    </div>
+
+</body>
+</html>
